@@ -64,12 +64,12 @@
       "fills": 35,
       "funding": -0.062066,
       "losses": 11,
-      "pct": -178.4369,
+      "pct": -138.1867,
       "pnl": -112.916719,
       "startEquity": 53.201515,
       "startEquityApprox": false,
       "startEquityMs": 1795449360036,
-      "startValue": 63.281032,
+      "startValue": 81.713146,
       "trades": 26,
       "win_rate": 21.4286,
       "wins": 3
@@ -87,7 +87,7 @@
       "startEquity": 0.014,
       "startEquityApprox": true,
       "startEquityMs": 1795536960015,
-      "startValue": 0.014001,
+      "startValue": 0.013999,
       "trades": 1,
       "win_rate": null,
       "wins": 0
@@ -199,11 +199,29 @@
       "trades": 0,
       "win_rate": null,
       "wins": 0
+    },
+    {
+      "closedPnl": 0.0,
+      "complete": false,
+      "date": "2026-12-02",
+      "fees": 0.0,
+      "fills": 0,
+      "funding": 0.0,
+      "losses": 0,
+      "pct": null,
+      "pnl": 0.0,
+      "startEquity": 0.013775,
+      "startEquityApprox": true,
+      "startEquityMs": 1796139360011,
+      "startValue": null,
+      "trades": 0,
+      "win_rate": null,
+      "wins": 0
     }
   ],
   "method": "sum(closedPnl) - USDC fill fees + funding; deposits and withdrawals excluded",
   "timezone": "Asia/Taipei",
-  "updatedAt": "2026-12-01T09:47:15+08:00",
-  "updatedAtMs": 1796089635496,
+  "updatedAt": "2026-12-02T10:01:43+08:00",
+  "updatedAtMs": 1796176903015,
   "version": 1
 }
