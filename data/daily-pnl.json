@@ -235,11 +235,29 @@
       "trades": 0,
       "win_rate": null,
       "wins": 0
+    },
+    {
+      "closedPnl": 0.0,
+      "complete": false,
+      "date": "2026-12-04",
+      "fees": 0.0,
+      "fills": 0,
+      "funding": 0.0,
+      "losses": 0,
+      "pct": null,
+      "pnl": 0.0,
+      "startEquity": 0.013775,
+      "startEquityApprox": true,
+      "startEquityMs": 1796312160099,
+      "startValue": null,
+      "trades": 0,
+      "win_rate": null,
+      "wins": 0
     }
   ],
   "method": "sum(closedPnl) - USDC fill fees + funding; deposits and withdrawals excluded",
   "timezone": "Asia/Taipei",
-  "updatedAt": "2026-12-03T14:57:30+08:00",
-  "updatedAtMs": 1796281050178,
+  "updatedAt": "2026-12-04T02:02:33+08:00",
+  "updatedAtMs": 1796320953791,
   "version": 1
 }
