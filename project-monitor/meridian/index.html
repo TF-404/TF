@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Meridian 監控｜Project Monitor</title>
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="section.css">
+<script src="../assets/site.js" defer></script>
+<script src="section.js" defer></script>
+</head>
+<body class="pm-meridian-page">
+<header class="site-header">
+  <div class="container">
+    <div>
+      <p class="back-link"><a href="../">← 回首頁</a></p>
+      <h1 class="site-title">Meridian 監控</h1>
+      <p class="site-subtitle">網站：<a href="https://meridianpulsehq.com" target="_blank" rel="noopener noreferrer">https://meridianpulsehq.com</a></p>
+    </div>
+    <p class="header-meta" id="pm-meridian-checked">檢查時間：尚未取得</p>
+  </div>
+</header>
+
+<main class="container">
+  <!-- project-monitor：meridian 區塊。嵌入其他頁面時只取 <section id="meridian">…</section>，並載入 section.css 與 section.js。 -->
+  <section id="meridian" class="pm-meridian" aria-labelledby="pm-meridian-title">
+    <div class="detail-header">
+      <h2 id="pm-meridian-title">Meridian</h2>
+      <p class="summary-subtitle">訂閱數、推播狀態與健康狀態</p>
+    </div>
+
+    <div class="pm-meridian__cards" aria-live="polite">
+      <article class="pm-meridian__card" data-metric="subscriptions">
+        <h3 class="pm-meridian__label">訂閱數</h3>
+        <p class="pm-meridian__value pm-meridian__missing" data-value>尚未取得</p>
+        <p class="pm-meridian__note" data-note>訂閱數屬於非公開資料，且不適合放在公開網站，因此不顯示。</p>
+      </article>
+
+      <article class="pm-meridian__card" data-metric="push">
+        <h3 class="pm-meridian__label">推播狀態</h3>
+        <p class="pm-meridian__value pm-meridian__missing" data-value>尚未取得</p>
+        <p class="pm-meridian__note" data-note>推播狀態只有 Discord 機器人帶金鑰才能讀取，公開網站無法取得。</p>
+      </article>
+
+      <article class="pm-meridian__card" data-metric="health">
+        <h3 class="pm-meridian__label">健康狀態</h3>
+        <p class="pm-meridian__value pm-meridian__missing" data-value>尚未取得</p>
+        <p class="pm-meridian__note" data-note>健康檢查端點目前被網站的安全檢查（Vercel 驗證）擋下，且未開放跨來源讀取，瀏覽器無法讀取狀態。</p>
+      </article>
+    </div>
+
+    <div class="panel pm-meridian__panel">
+      <h2>資料來源說明</h2>
+      <ul class="pm-meridian__sources">
+        <li><strong>訂閱數：</strong>只在 Meridian 的管理員後台統計，需要管理員登入；公開頁面不公開訂閱數。</li>
+        <li><strong>推播狀態：</strong>Discord 機器人的訂閱清單與推播紀錄需要平台金鑰；本網站不存放任何金鑰。</li>
+        <li><strong>健康狀態：</strong>Meridian 的 <code>/api/health</code> 本身不需登入，但目前對外回傳安全驗證頁，且沒有允許 GitHub Pages 跨來源讀取，所以無法確認是否正常。</li>
+      </ul>
+      <p class="notice">拿不到的數據一律顯示「尚未取得」，不會以估計值或其他數字代替。時間皆為台北時間。</p>
+      <p class="pm-meridian__probe" id="pm-meridian-probe" hidden></p>
+    </div>
+
+    <div class="detail-grid pm-meridian__panel">
+      <section class="card panel" data-project="meridian" aria-label="摘要">
+        <div id="pm-meridian-summary"><p class="card-loading">摘要：訂閱數、推播狀態、健康狀態皆為「尚未取得」。</p></div>
+      </section>
+      <section class="panel">
+      <h2>連結</h2>
+      <ul class="link-list">
+        <li><a href="https://meridianpulsehq.com" target="_blank" rel="noopener noreferrer">Meridian 官方網站</a></li>
+        <li><a href="https://meridianpulsehq.com/pricing" target="_blank" rel="noopener noreferrer">Meridian 方案與價格</a></li>
+      </ul>
+      </section>
+    </div>
+  </section>
+  <noscript><p class="notice">未啟用 JavaScript 時，所有數據顯示為「尚未取得」。</p></noscript>
+</main>
+
+<footer class="site-footer">
+  <div class="container">Project Monitor｜Meridian</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clipping｜Project Monitor</title>
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="section.css">
+<script src="../assets/site.js" defer></script>
+<script src="section.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <div>
+      <p class="site-subtitle"><a class="back-link" href="../">← 回首頁</a></p>
+      <h1 class="site-title">Clipping</h1>
+      <p class="site-subtitle">Clipora 短影音剪輯</p>
+    </div>
+    <p class="header-meta" id="clipping-snapshot">資料快照時間：載入中…</p>
+  </div>
+</header>
+
+<main class="container pm-clipping" id="clipping">
+  <section class="pm-clipping__cards" id="clipping-cards" aria-label="Clipping 摘要" aria-live="polite"></section>
+
+  <section class="panel pm-clipping__panel" aria-labelledby="clipping-accounts-title">
+    <h2 id="clipping-accounts-title">帳號狀態</h2>
+    <ul class="pm-clipping__accounts" id="clipping-accounts"></ul>
+  </section>
+
+  <section class="panel pm-clipping__panel" aria-labelledby="clipping-campaigns-title">
+    <h2 id="clipping-campaigns-title">活動（Clipping 活動）</h2>
+    <div class="pm-clipping__tablewrap">
+      <table class="pm-clipping__table" id="clipping-campaigns">
+        <thead>
+          <tr>
+            <th scope="col">活動名稱</th>
+            <th scope="col">活動狀態</th>
+            <th scope="col">支援平台</th>
+            <th scope="col" class="pm-clipping__num">短片數</th>
+            <th scope="col" class="pm-clipping__num">累計觀看數</th>
+            <th scope="col" class="pm-clipping__num">預估收益（USD）</th>
+            <th scope="col" class="pm-clipping__num">實際收益（USD）</th>
+            <th scope="col">更新時間</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <ul class="pm-clipping__notes" id="clipping-campaign-notes"></ul>
+  </section>
+
+  <section class="panel pm-clipping__panel" aria-labelledby="clipping-clips-title">
+    <h2 id="clipping-clips-title">短片（Clipping 短片）</h2>
+    <p class="notice" id="clipping-clips-hint"></p>
+    <div class="pm-clipping__tablewrap">
+      <table class="pm-clipping__table" id="clipping-clips">
+        <thead>
+          <tr>
+            <th scope="col">短片編號</th>
+            <th scope="col">平台</th>
+            <th scope="col">開頭類型</th>
+            <th scope="col">提交狀態</th>
+            <th scope="col">草稿排程</th>
+            <th scope="col">發布時間</th>
+            <th scope="col">短片連結</th>
+            <th scope="col" class="pm-clipping__num">觀看數</th>
+            <th scope="col" class="pm-clipping__num">預估收益（USD）</th>
+            <th scope="col" class="pm-clipping__num">實際收益（USD）</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+  <noscript><p class="notice">此頁需要 JavaScript 才能顯示資料快照。</p></noscript>
+</main>
+
+<footer class="site-footer">
+  <div class="container">資料來源：Clipping 活動與短片紀錄的靜態快照，不會即時更新。空白或不公開的欄位顯示為「尚未取得」。時間皆為台北時間。</div>
+</footer>
+</body>
+</html>

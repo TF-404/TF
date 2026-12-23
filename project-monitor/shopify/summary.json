@@ -1,0 +1,33 @@
+{
+  "id": "shopify",
+  "title": "Shopify",
+  "subtitle": "EverydayEase",
+  "status": {
+    "label": "狀態",
+    "value": null
+  },
+  "updatedAt": "2026-12-23T22:23:26+08:00",
+  "metrics": [
+    {
+      "label": "商品數",
+      "value": 500,
+      "note": "公開 products.json 快照，細節頁會即時重新計數"
+    },
+    {
+      "label": "訂單",
+      "value": null,
+      "note": "後台私人資料，不公開"
+    },
+    {
+      "label": "銷售",
+      "value": null,
+      "note": "後台私人資料，不公開"
+    }
+  ],
+  "links": [
+    {
+      "label": "EverydayEase",
+      "href": "https://0r29kb-ts.myshopify.com/"
+    }
+  ]
+}

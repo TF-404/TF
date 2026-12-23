@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roblox｜方案監控</title>
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="section.css">
+  <script src="../assets/site.js" defer></script>
+  <script src="section.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="back-link" href="../">← 回首頁總覽</a>
+      <div class="header-meta" id="rb-snapshot">資料快照時間：載入中…</div>
+    </div>
+  </header>
+
+  <main class="container pm-roblox" id="roblox">
+    <div class="detail-header">
+      <h1>Roblox</h1>
+      <p class="summary-subtitle" id="rb-game">Throw A Rocket Into Space!（爆射火箭衝宇宙）</p>
+    </div>
+
+    <div class="detail-grid">
+      <section class="card panel" data-project="roblox" aria-label="摘要">
+        <div id="summary"><p class="card-loading">載入中…</p></div>
+      </section>
+
+      <section class="panel" aria-labelledby="rb-status-title">
+        <h2 id="rb-status-title">遊戲狀態</h2>
+        <div class="pm-roblox__status">
+          <span class="pm-roblox__status-label">遊戲名稱</span>
+          <span id="rb-gamename">Throw A Rocket Into Space!（爆射火箭衝宇宙）</span>
+        </div>
+        <div class="pm-roblox__status">
+          <span class="pm-roblox__status-label">目前狀態</span>
+          <span class="badge badge-missing" id="rb-status">尚未取得</span>
+        </div>
+        <p class="notice" id="rb-status-note"></p>
+      </section>
+    </div>
+
+    <section class="panel pm-roblox__panel" aria-labelledby="rb-assets-title">
+      <h2 id="rb-assets-title">素材數量</h2>
+      <div class="pm-roblox__total">
+        <span class="pm-roblox__total-label">素材總數</span>
+        <span class="pm-roblox__total-value" id="rb-total">尚未取得</span>
+      </div>
+      <p class="notice" id="rb-unit"></p>
+
+      <div class="pm-roblox__cols">
+        <div>
+          <h3 class="pm-roblox__h3">依分類</h3>
+          <div class="pm-roblox__tablewrap">
+            <table class="pm-roblox__table" id="rb-bycat">
+              <thead><tr><th scope="col">分類</th><th scope="col" class="pm-roblox__num">數量</th></tr></thead>
+              <tbody></tbody>
+              <tfoot></tfoot>
+            </table>
+          </div>
+        </div>
+        <div>
+          <h3 class="pm-roblox__h3">依來源</h3>
+          <div class="pm-roblox__tablewrap">
+            <table class="pm-roblox__table" id="rb-bysource">
+              <thead><tr><th scope="col">來源</th><th scope="col" class="pm-roblox__num">數量</th></tr></thead>
+              <tbody></tbody>
+              <tfoot></tfoot>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="detail-grid pm-roblox__panel">
+      <section class="panel" aria-labelledby="rb-metrics-title">
+        <h2 id="rb-metrics-title">其他遊戲數據</h2>
+        <dl class="metrics" id="rb-metrics"></dl>
+      </section>
+
+      <section class="panel" aria-labelledby="rb-source-title">
+        <h2 id="rb-source-title">資料來源與連結</h2>
+        <p id="rb-drive">素材資料夾連結：<span class="pm-roblox__missing">尚未取得</span></p>
+        <ul class="pm-roblox__notes" id="rb-sources"></ul>
+        <p class="notice">資料為靜態快照，不會即時更新。拿不到或不公開的數據顯示「尚未取得」。所有時間皆為台北時間。</p>
+      </section>
+    </div>
+    <noscript><p class="notice">此頁需要 JavaScript 才能顯示資料快照。</p></noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">拿不到或不適合公開的數據一律顯示「尚未取得」。所有時間皆為台北時間。</div>
+  </footer>
+</body>
+</html>

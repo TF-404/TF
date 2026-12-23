@@ -1,0 +1,58 @@
+/* clipping 細節頁樣式，全部限定在 .pm-clipping 內 */
+.pm-clipping .pm-clipping__cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 18px;
+}
+.pm-clipping .pm-clipping__card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--clipping);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 14px 16px;
+}
+.pm-clipping .pm-clipping__card-label { margin: 0 0 4px; color: var(--muted); font-size: .875rem; }
+.pm-clipping .pm-clipping__card-value { margin: 0; font-size: 1.7rem; font-weight: 700; line-height: 1.25; font-variant-numeric: tabular-nums; }
+.pm-clipping .pm-clipping__card-sub { margin: 6px 0 0; color: var(--muted); font-size: .85rem; }
+.pm-clipping .pm-clipping__missing { color: var(--missing); font-weight: 500; }
+.pm-clipping .pm-clipping__card-value.pm-clipping__missing { font-size: 1.3rem; }
+
+.pm-clipping .pm-clipping__panel { margin-bottom: 18px; }
+
+.pm-clipping .pm-clipping__accounts {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px;
+}
+.pm-clipping .pm-clipping__account {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px;
+  border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px;
+}
+.pm-clipping .pm-clipping__account-platform { font-weight: 600; min-width: 84px; }
+.pm-clipping .pm-clipping__account-name { color: var(--muted); flex: 1 1 auto; }
+.pm-clipping .pm-clipping__account-source { flex-basis: 100%; color: var(--muted); font-size: .78rem; }
+.pm-clipping .pm-clipping__badge--ok { background: rgba(43, 138, 62, .14); color: #2b8a3e; }
+.pm-clipping .pm-clipping__badge--warn { background: rgba(232, 89, 12, .14); color: #e8590c; }
+
+.pm-clipping .pm-clipping__tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.pm-clipping .pm-clipping__table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+.pm-clipping .pm-clipping__table th,
+.pm-clipping .pm-clipping__table td {
+  padding: 8px 10px; border-bottom: 1px solid var(--border);
+  text-align: left; vertical-align: top; white-space: nowrap;
+}
+.pm-clipping .pm-clipping__table th { color: var(--muted); font-weight: 600; font-size: .82rem; }
+.pm-clipping .pm-clipping__table .pm-clipping__wrap { white-space: normal; min-width: 220px; }
+.pm-clipping .pm-clipping__table .pm-clipping__num { text-align: right; font-variant-numeric: tabular-nums; }
+.pm-clipping .pm-clipping__table .pm-clipping__empty { text-align: center; color: var(--muted); padding: 18px; white-space: normal; }
+.pm-clipping .pm-clipping__notes { margin: 12px 0 0; padding-left: 18px; color: var(--muted); font-size: .85rem; }
+.pm-clipping .notice { margin: 0 0 12px; }
+
+@media (max-width: 900px) {
+  .pm-clipping .pm-clipping__cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .pm-clipping .pm-clipping__cards,
+  .pm-clipping .pm-clipping__accounts { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,152 @@
+/* Shopify 細節頁樣式：全部選擇器都限定在 .shopify-section 內，不影響其他頁面 */
+.shopify-section {
+  --shopify-bg: #f6f7f9;
+  --shopify-card: #ffffff;
+  --shopify-border: #e2e5ea;
+  --shopify-text: #1f2430;
+  --shopify-muted: #667085;
+  --shopify-accent: #1f7a4d;
+  --shopify-alert-bg: #fff6e5;
+  --shopify-alert-border: #f0c36d;
+  box-sizing: border-box;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+  color: var(--shopify-text);
+  font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+}
+.shopify-section *,
+.shopify-section *::before,
+.shopify-section *::after { box-sizing: border-box; }
+.shopify-section a { color: var(--shopify-accent); }
+
+.shopify-section .shopify-header { margin-bottom: 20px; }
+.shopify-section .shopify-back { display: inline-block; margin-bottom: 8px; text-decoration: none; font-size: 0.95rem; }
+.shopify-section .shopify-back:hover { text-decoration: underline; }
+.shopify-section .shopify-title { margin: 0; font-size: 1.9rem; }
+.shopify-section .shopify-subtitle { margin: 4px 0 0; color: var(--shopify-muted); }
+
+.shopify-section .shopify-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.shopify-section .shopify-card {
+  background: var(--shopify-card);
+  border: 1px solid var(--shopify-border);
+  border-radius: 12px;
+  padding: 16px 18px;
+}
+.shopify-section .shopify-card-label { margin: 0 0 6px; font-size: 0.95rem; font-weight: 600; color: var(--shopify-muted); }
+.shopify-section .shopify-card-value { margin: 0; font-size: 1.8rem; font-weight: 700; }
+.shopify-section .shopify-na { color: var(--shopify-muted); font-weight: 500; }
+.shopify-section .shopify-card-note { margin: 6px 0 0; font-size: 0.85rem; color: var(--shopify-muted); }
+
+.shopify-section .shopify-alert {
+  margin: 16px 0 0;
+  padding: 10px 14px;
+  background: var(--shopify-alert-bg);
+  border: 1px solid var(--shopify-alert-border);
+  border-radius: 8px;
+}
+
+.shopify-section .shopify-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 16px 0 24px;
+}
+.shopify-section .shopify-meta dl { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 0; }
+.shopify-section .shopify-meta dl div { display: flex; gap: 8px; }
+.shopify-section .shopify-meta dt { color: var(--shopify-muted); }
+.shopify-section .shopify-meta dd { margin: 0; }
+.shopify-section .shopify-refresh {
+  border: 1px solid var(--shopify-border);
+  background: var(--shopify-card);
+  color: var(--shopify-text);
+  border-radius: 8px;
+  padding: 6px 14px;
+  font: inherit;
+  cursor: pointer;
+}
+.shopify-section .shopify-refresh:disabled { opacity: 0.6; cursor: default; }
+
+.shopify-section .shopify-list-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.shopify-section .shopify-list-head h2 { margin: 0; font-size: 1.25rem; }
+.shopify-section .shopify-search-label { display: flex; align-items: center; gap: 8px; color: var(--shopify-muted); }
+.shopify-section .shopify-search-label input {
+  font: inherit;
+  padding: 6px 10px;
+  border: 1px solid var(--shopify-border);
+  border-radius: 8px;
+  min-width: 220px;
+}
+.shopify-section .shopify-list-status { margin: 8px 0; color: var(--shopify-muted); font-size: 0.9rem; }
+
+.shopify-section .shopify-table-wrap { overflow-x: auto; }
+.shopify-section .shopify-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--shopify-card);
+  border: 1px solid var(--shopify-border);
+  border-radius: 12px;
+  font-size: 0.95rem;
+}
+.shopify-section .shopify-table th,
+.shopify-section .shopify-table td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--shopify-border);
+  vertical-align: top;
+}
+.shopify-section .shopify-table th { background: var(--shopify-bg); font-weight: 600; white-space: nowrap; }
+.shopify-section .shopify-table tbody tr:last-child td { border-bottom: none; }
+.shopify-section .shopify-col-index { color: var(--shopify-muted); width: 3.5em; }
+.shopify-section .shopify-col-price,
+.shopify-section .shopify-col-updated { white-space: nowrap; }
+
+.shopify-section .shopify-footer { margin-top: 28px; color: var(--shopify-muted); font-size: 0.85rem; }
+
+@media (max-width: 720px) {
+  .shopify-section .shopify-metrics { grid-template-columns: 1fr; }
+  .shopify-section .shopify-search-label { width: 100%; }
+  .shopify-section .shopify-search-label input { flex: 1; min-width: 0; }
+
+  /* 手機：表格改為每件商品一張卡片 */
+  .shopify-section .shopify-table,
+  .shopify-section .shopify-table tbody,
+  .shopify-section .shopify-table tr,
+  .shopify-section .shopify-table td { display: block; width: 100%; }
+  .shopify-section .shopify-table { border: none; background: transparent; }
+  .shopify-section .shopify-table thead { display: none; }
+  .shopify-section .shopify-table tr {
+    background: var(--shopify-card);
+    border: 1px solid var(--shopify-border);
+    border-radius: 10px;
+    margin-bottom: 10px;
+    padding: 8px 12px;
+  }
+  .shopify-section .shopify-table td {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    border-bottom: none;
+    padding: 4px 0;
+    white-space: normal;
+  }
+  .shopify-section .shopify-table td::before {
+    content: attr(data-label);
+    color: var(--shopify-muted);
+    flex: 0 0 auto;
+  }
+  .shopify-section .shopify-col-title { font-weight: 600; }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "roblox",
+  "title": "Roblox",
+  "subtitle": "Throw A Rocket Into Space!（爆射火箭衝宇宙）",
+  "status": {
+    "label": "遊戲狀態",
+    "value": null
+  },
+  "updatedAt": "2026-12-23T22:24:28+08:00",
+  "metrics": [
+    {
+      "label": "素材數量",
+      "value": 221,
+      "note": "素材檔案數"
+    },
+    {
+      "label": "線上玩家人數",
+      "value": null,
+      "note": ""
+    },
+    {
+      "label": "造訪次數",
+      "value": null,
+      "note": ""
+    }
+  ],
+  "links": []
+}

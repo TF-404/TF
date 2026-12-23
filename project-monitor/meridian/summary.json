@@ -1,0 +1,33 @@
+{
+  "id": "meridian",
+  "title": "Meridian",
+  "subtitle": "meridianpulsehq.com",
+  "status": {
+    "label": "健康狀態",
+    "value": null
+  },
+  "updatedAt": null,
+  "metrics": [
+    {
+      "label": "訂閱數",
+      "value": null,
+      "note": "非公開資料"
+    },
+    {
+      "label": "推播狀態",
+      "value": null,
+      "note": "需要機器人金鑰"
+    },
+    {
+      "label": "健康狀態",
+      "value": null,
+      "note": "瀏覽器無法讀取"
+    }
+  ],
+  "links": [
+    {
+      "label": "Meridian 官方網站",
+      "href": "https://meridianpulsehq.com"
+    }
+  ]
+}
