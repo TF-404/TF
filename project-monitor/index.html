@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>方案監控總覽</title>
+  <meta name="description" content="Roblox、Clipping、Shopify、Meridian 四個方案的監控總覽">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div>
+        <h1 class="site-title">方案監控總覽</h1>
+        <p class="site-subtitle">一次查看 Roblox、Clipping、Shopify、Meridian 四個方案</p>
+      </div>
+      <div class="header-meta">頁面開啟時間：<span id="opened-at">—</span></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2 class="section-heading">四個方案</h2>
+    <div class="overview-grid" id="overview">
+      <article class="card" data-project="roblox" data-title="Roblox"><p class="card-loading">載入中…</p></article>
+      <article class="card" data-project="clipping" data-title="Clipping"><p class="card-loading">載入中…</p></article>
+      <article class="card" data-project="shopify" data-title="Shopify"><p class="card-loading">載入中…</p></article>
+      <article class="card" data-project="meridian" data-title="Meridian"><p class="card-loading">載入中…</p></article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">拿不到或不適合公開的數據一律顯示「尚未取得」。所有時間皆為台北時間。</div>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      var M = window.Monitor;
+      document.getElementById("opened-at").textContent = M.formatTaipei(new Date().toISOString());
+      var cards = document.querySelectorAll(".card[data-project]");
+      Array.prototype.forEach.call(cards, function (card) {
+        var id = card.getAttribute("data-project");
+        M.loadJSON(id + "/summary.json").then(function (summary) {
+          M.renderSummary(card, summary, {
+            detailHref: id + "/",
+            fallbackTitle: card.getAttribute("data-title")
+          });
+        });
+      });
+    });
+  </script>
+</body>
+</html>

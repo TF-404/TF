@@ -1,0 +1,35 @@
+/* project-monitor：meridian 區塊樣式。所有規則限定在 .pm-meridian 內，不會影響其他區塊。共用配色沿用 assets/site.css 的變數。 */
+.pm-meridian {
+  --pmm-surface: var(--surface, #ffffff);
+  --pmm-border: var(--border, #e3e7ef);
+  --pmm-muted: var(--muted, #667085);
+  --pmm-missing: var(--missing, #8a93a6);
+  --pmm-accent: var(--meridian, #1c7ed6);
+  --pmm-ok: #16794a;
+  --pmm-bad: #c92a2a;
+}
+.pm-meridian__cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 18px;
+}
+.pm-meridian__card {
+  background: var(--pmm-surface);
+  border: 1px solid var(--pmm-border);
+  border-top: 4px solid var(--pmm-accent);
+  border-radius: var(--radius, 14px);
+  box-shadow: var(--shadow, none);
+  padding: 16px 18px;
+}
+.pm-meridian__label { margin: 0 0 6px; font-size: .95rem; color: var(--pmm-muted); font-weight: 600; }
+.pm-meridian__value { margin: 0; font-size: 1.8rem; font-weight: 700; line-height: 1.25; font-variant-numeric: tabular-nums; }
+.pm-meridian__value.pm-meridian__missing { color: var(--pmm-missing); font-size: 1.4rem; font-weight: 500; }
+.pm-meridian__value.pm-meridian__ok { color: var(--pmm-ok); }
+.pm-meridian__value.pm-meridian__bad { color: var(--pmm-bad); }
+.pm-meridian__note { margin: 8px 0 0; color: var(--pmm-muted); font-size: .85rem; }
+.pm-meridian__panel { margin-bottom: 18px; }
+.pm-meridian__sources { margin: 0 0 10px; padding-left: 1.2em; }
+.pm-meridian__sources li { margin: 4px 0; }
+.pm-meridian__probe { margin: 8px 0 0; color: var(--pmm-muted); font-size: .85rem; }
+@media (max-width: 760px) { .pm-meridian__cards { grid-template-columns: 1fr; } }

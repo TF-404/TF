@@ -1,0 +1,38 @@
+{
+  "id": "clipping",
+  "title": "Clipping",
+  "subtitle": "Clipora 短影音剪輯",
+  "status": {
+    "label": "發布狀態",
+    "value": "尚未發布任何短片"
+  },
+  "updatedAt": "2026-12-23T22:21:00+08:00",
+  "metrics": [
+    {
+      "label": "觀看數",
+      "value": null,
+      "note": "短片分頁的觀看數皆為空白"
+    },
+    {
+      "label": "收益",
+      "value": null,
+      "note": "不公開顯示"
+    },
+    {
+      "label": "短片數",
+      "value": 0,
+      "note": "已發布；已記錄 48 筆草稿（12 支短片 × 平台），皆尚未發布"
+    },
+    {
+      "label": "帳號狀態",
+      "value": "YouTube 已建立、TikTok 尚未建立",
+      "note": "Instagram 已建立；X 尚未取得"
+    }
+  ],
+  "links": [
+    {
+      "label": "YouTube：Clipora Shorts",
+      "href": "https://www.youtube.com/@CliporaShortsYT"
+    }
+  ]
+}

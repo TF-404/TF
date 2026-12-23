@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopify｜EverydayEase｜專案監控</title>
+  <link rel="stylesheet" href="section.css">
+  <script src="section.js" defer></script>
+</head>
+<body>
+  <div class="shopify-section">
+    <header class="shopify-header">
+      <a class="shopify-back" href="../">← 回首頁</a>
+      <h1 class="shopify-title">Shopify</h1>
+      <p class="shopify-subtitle">
+        商店：<a href="https://0r29kb-ts.myshopify.com/" target="_blank" rel="noopener noreferrer">EverydayEase</a>
+      </p>
+    </header>
+
+    <main>
+      <section class="shopify-metrics" aria-label="Shopify 指標">
+        <article class="shopify-card">
+          <h2 class="shopify-card-label">商品數</h2>
+          <p class="shopify-card-value shopify-na" id="shopify-metric-products" data-shopify-na>尚未取得</p>
+          <p class="shopify-card-note" id="shopify-products-note">來源：商店公開 products.json</p>
+        </article>
+        <article class="shopify-card">
+          <h2 class="shopify-card-label">訂單</h2>
+          <p class="shopify-card-value shopify-na" id="shopify-metric-orders" data-shopify-na>尚未取得</p>
+          <p class="shopify-card-note">訂單屬於後台私人資料，公開網站不顯示</p>
+        </article>
+        <article class="shopify-card">
+          <h2 class="shopify-card-label">銷售</h2>
+          <p class="shopify-card-value shopify-na" id="shopify-metric-sales" data-shopify-na>尚未取得</p>
+          <p class="shopify-card-note">銷售屬於後台私人資料，公開網站不顯示</p>
+        </article>
+      </section>
+
+      <p class="shopify-alert" id="shopify-status" role="status" hidden></p>
+
+      <section class="shopify-meta" aria-label="資料資訊">
+        <dl>
+          <div><dt>資料取得時間</dt><dd id="shopify-fetched" class="shopify-na" data-shopify-na>尚未取得</dd></div>
+          <div><dt>商店幣別</dt><dd id="shopify-currency" class="shopify-na" data-shopify-na>尚未取得</dd></div>
+        </dl>
+        <button type="button" class="shopify-refresh" id="shopify-refresh">重新整理</button>
+      </section>
+
+      <section class="shopify-list" aria-labelledby="shopify-list-title">
+        <div class="shopify-list-head">
+          <h2 id="shopify-list-title">公開商品清單</h2>
+          <label class="shopify-search-label">
+            <span>搜尋</span>
+            <input type="search" id="shopify-search" placeholder="商品名稱、類型或品牌" autocomplete="off">
+          </label>
+        </div>
+        <p class="shopify-list-status" id="shopify-list-status" role="status">載入中…</p>
+        <div class="shopify-table-wrap">
+          <table class="shopify-table" id="shopify-products-table" hidden>
+            <thead>
+              <tr>
+                <th scope="col">#</th>
+                <th scope="col">商品名稱</th>
+                <th scope="col">類型</th>
+                <th scope="col">價格</th>
+                <th scope="col">更新時間（台北時間）</th>
+              </tr>
+            </thead>
+            <tbody id="shopify-products-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <footer class="shopify-footer">
+        <p>商品資料來自商店公開的 products.json。訂單與銷售為後台私人資料，本頁不取得也不顯示，一律標示「<span data-shopify-na>尚未取得</span>」。所有時間皆為台北時間。</p>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,19 @@
+/* roblox 細節頁樣式，全部限定在 .pm-roblox 內，沿用 site.css 的 CSS 變數（含深色模式） */
+.pm-roblox__panel { margin-top: 18px; }
+.pm-roblox__status { display: flex; align-items: center; gap: 8px; margin: 4px 0 10px; flex-wrap: wrap; }
+.pm-roblox__status-label { color: var(--muted); font-size: .9rem; }
+.pm-roblox__total { display: flex; align-items: baseline; gap: 12px; margin: 4px 0 6px; }
+.pm-roblox__total-label { color: var(--muted); }
+.pm-roblox__total-value { font-size: 1.8rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.pm-roblox__h3 { margin: 16px 0 8px; font-size: .98rem; }
+.pm-roblox__cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 24px; }
+@media (max-width: 760px) { .pm-roblox__cols { grid-template-columns: 1fr; } }
+.pm-roblox__tablewrap { overflow-x: auto; }
+.pm-roblox__table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+.pm-roblox__table th, .pm-roblox__table td { padding: 7px 8px; border-bottom: 1px solid var(--border); text-align: left; white-space: nowrap; }
+.pm-roblox__table thead th { color: var(--muted); font-weight: 600; }
+.pm-roblox__table .pm-roblox__num { text-align: right; font-variant-numeric: tabular-nums; }
+.pm-roblox__table tfoot td, .pm-roblox__table tfoot th { font-weight: 700; border-top: 2px solid var(--border); border-bottom: 0; }
+.pm-roblox__missing { color: var(--missing); font-weight: 400; }
+.pm-roblox__notes { margin: 10px 0; padding-left: 1.2em; color: var(--muted); font-size: .88rem; }
+.pm-roblox__notes li { margin: 3px 0; }

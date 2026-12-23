@@ -1,0 +1,109 @@
+{
+  "id": "roblox",
+  "game": {
+    "name": "Throw A Rocket Into Space!",
+    "nameZh": "爆射火箭衝宇宙"
+  },
+  "snapshotAt": "2026-12-23T22:24:28+08:00",
+  "status": {
+    "label": "遊戲狀態",
+    "value": null,
+    "note": "公開網站不顯示"
+  },
+  "assets": {
+    "unit": "素材檔案數（一個素材算 1 個）",
+    "total": 221,
+    "byCategory": [
+      {
+        "name": "01_遊戲模板",
+        "count": 54
+      },
+      {
+        "name": "02_系統與框架",
+        "count": 28
+      },
+      {
+        "name": "03_模型",
+        "count": 50
+      },
+      {
+        "name": "04_UI與圖示",
+        "count": 26
+      },
+      {
+        "name": "05_動畫與動作",
+        "count": 6
+      },
+      {
+        "name": "06_VFX與光影",
+        "count": 12
+      },
+      {
+        "name": "07_音效",
+        "count": 9
+      },
+      {
+        "name": "08_AI技能與提示詞",
+        "count": 27
+      },
+      {
+        "name": "09_綜合素材庫",
+        "count": 6
+      },
+      {
+        "name": "10_預覽影片",
+        "count": 3
+      }
+    ],
+    "bySource": [
+      {
+        "name": "來源一",
+        "count": 153
+      },
+      {
+        "name": "來源二",
+        "count": 45
+      },
+      {
+        "name": "來源三",
+        "count": 23
+      }
+    ]
+  },
+  "sources": [
+    "本機素材清單與索引（唯讀）",
+    "Google Drive 素材資料夾（唯讀交叉核對）"
+  ],
+  "driveFolder": {
+    "label": "素材資料夾連結",
+    "href": null,
+    "note": "私人資料，公開網站不顯示"
+  },
+  "metrics": [
+    {
+      "label": "線上玩家人數",
+      "value": null
+    },
+    {
+      "label": "造訪次數",
+      "value": null
+    },
+    {
+      "label": "收藏數",
+      "value": null
+    },
+    {
+      "label": "按讚／倒讚",
+      "value": null
+    },
+    {
+      "label": "收益",
+      "value": null,
+      "note": "公開網站不顯示"
+    },
+    {
+      "label": "遊戲頁面連結",
+      "value": null
+    }
+  ]
+}
